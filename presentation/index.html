@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Take, présentation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#060607;--panel:#111113;--line:#232327;--fg:#ECEDEE;--mut:#9A9DA3;--dim:#6C6F75;--red:#FF3B30;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:72px;border-top:1px solid var(--line)}
+h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(28px,4.2vw,42px);font-weight:800;letter-spacing:-.02em}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+.k{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+.lead{font-size:clamp(18px,2.2vw,21px);color:var(--mut);max-width:58ch;margin-top:18px}
+/* Hero */
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden;padding-block:56px}
+.hero .planet{position:absolute;right:-18vw;top:50%;transform:translateY(-50%);width:min(980px,110vw);max-width:none;opacity:.95;pointer-events:none}
+.hero .txt{position:relative;max-width:560px}
+.word{font-size:clamp(64px,11vw,128px);font-weight:800;letter-spacing:-.045em;line-height:.9}
+.word span{color:var(--red)}
+.tag{font-size:clamp(20px,2.6vw,26px);font-weight:600;margin-top:18px}
+.hero .lead{margin-top:14px}
+@media (max-width:760px){.hero .planet{right:-45vw;opacity:.55}}
+/* Grids */
+.grid{display:grid;gap:16px;margin-top:40px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card p{color:var(--mut);font-size:16px}
+.num{font-size:44px;font-weight:800;letter-spacing:-.03em;color:var(--fg)}
+.num em{font-style:normal;color:var(--red)}
+.steps{counter-reset:s}
+.steps .card h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;font-size:14px;margin-right:10px;vertical-align:2px}
+/* Showcase */
+.show{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:40px}
+.show figure{margin:0;display:flex;justify-content:center}
+.phone{width:min(300px,100%);border-radius:36px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.show .points{display:flex;flex-direction:column;gap:22px}
+.show .points p{color:var(--mut)}
+@media (max-width:760px){.show{grid-template-columns:1fr}}
+.vote{display:flex;gap:10px;margin-top:6px}
+.vote span{flex:1;text-align:center;padding:10px 0;border-radius:12px;font-weight:700;border:1px solid var(--line)}
+.vote .y{background:var(--fg);color:var(--bg)}
+.bar{height:8px;border-radius:8px;background:#26262A;overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;width:62%;background:var(--red)}
+.small{font-size:13px;color:var(--dim)}
+ul.clean{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+ul.clean li{padding-left:22px;position:relative;color:var(--mut)}
+ul.clean li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--red)}
+ul.clean b{color:var(--fg);font-weight:600}
+footer{padding-block:48px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+</style></head><body>
+
+<header class="hero">
+  <img class="planet" src="planete.png" alt="">
+  <div class="wrap" style="width:100%">
+    <div class="txt">
+      <div class="word">take<span>.</span></div>
+      <p class="tag">Ton avis sur tout. En un tap.</p>
+      <p class="lead">Take est l'application où chacun donne son avis sur l'actualité en un geste, et voit aussitôt ce que pense le reste du monde.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section><div class="wrap">
+  <div class="k">Le constat</div>
+  <h2>On passe nos journées à lire des débats, sans jamais dire ce qu'on pense.</h2>
+  <p class="lead">Les réseaux sociaux mesurent l'attention : les vues, les likes, les partages. Ils ne mesurent pas l'opinion. Pour savoir ce que les gens pensent vraiment d'une décision, d'une annonce ou d'une polémique, il faut lire des centaines de commentaires écrits par ceux qui crient le plus fort. Et donner son propre avis, c'est s'exposer.</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="k">La réponse</div>
+  <h2>Une question. Deux réponses. Le monde entier.</h2>
+  <p class="lead">Un Take, c'est une question courte sur un fait d'actualité, à laquelle on répond Oui ou Non. On vote en un tap, et le résultat apparaît tout de suite : la part du monde qui pense comme toi, et celle qui pense le contraire.</p>
+  <div class="grid g3 steps">
+    <div class="card"><h3>Une question claire</h3><p>Chaque Take porte sur un seul événement en cours : une décision, une annonce, une polémique, une sortie. Jamais un pronostic, jamais un vieux débat.</p></div>
+    <div class="card"><h3>Un tap pour voter</h3><p>Oui ou Non. Un contexte neutre, de quelques lignes, permet de voter informé même sur un sujet qu'on découvre.</p>
+      <div class="vote"><span>Non</span><span class="y">Oui</span></div></div>
+    <div class="card"><h3>Le résultat, tout de suite</h3><p>On voit la répartition des votes et son évolution. Puis on lit les commentaires, on répond, on partage.</p>
+      <div class="bar"><i></i></div><p class="small">62 % Oui · 38 % Non (exemple)</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="k">L'application</div>
+  <h2>Pensée pour aller vite, et pour être belle.</h2>
+  <div class="show">
+    <figure><img class="phone" src="accueil.png" alt="L'écran d'accueil de Take : la Terre en noir et gris, le mot take et les boutons de connexion"></figure>
+    <div class="points">
+      <div><h3>Le fil des Takes</h3><p>L'actualité du jour, en questions. Un curateur automatique repère les sujets qui font parler et rédige les Takes ; chacun est signalé comme généré par IA quand c'est le cas.</p></div>
+      <div><h3>L'anonymat, Take par Take</h3><p>Sur un sujet sensible, on peut voter ou commenter en anonyme, sur ce Take seulement. L'identité de l'auteur n'apparaît nulle part : ni dans l'app, ni dans les notifications, ni dans les liens partagés.</p></div>
+      <div><h3>Les questions anonymes</h3><p>On peut poser une question à un ami sans dire qui on est. Il répond, et choisit de publier sa réponse ou non.</p></div>
+      <div><h3>Le social, simplement</h3><p>Un profil avec ses Takes et son Top 8 d'amis, des messages privés en tête-à-tête, le repost pour faire circuler un Take.</p></div>
+    </div>
+  </div>
+  <div class="show" style="margin-top:56px">
+    <div class="points">
+      <div><h3>Take Rush, le jeu</h3><p>Un jeu d'arcade où l'on fait voyager la Terre de Take entre les obstacles, en solo pour battre son score ou en duel contre un ami. On peut filmer sa partie avec la caméra avant et la partager.</p></div>
+      <div><h3>Une identité : la Terre</h3><p>La même Terre, en noir et gris, accompagne l'utilisateur de l'écran d'accueil jusqu'au jeu. Elle dit l'essentiel : sur Take, c'est le monde qui répond.</p></div>
+    </div>
+    <figure><img class="phone" src="take-rush.png" alt="Une partie de Take Rush : la Terre de Take devant des obstacles, sur fond étoilé"></figure>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="k">Pourquoi Take est différent</div>
+  <h2>L'opinion au centre, la confiance comme fondation.</h2>
+  <div class="grid g2">
+    <div class="card"><h3>On mesure ce que les gens pensent</h3><p>Pas ce qu'ils regardent. Chaque vote compte pour un, celui qui parle fort comme celui qui ne commente jamais.</p></div>
+    <div class="card"><h3>Une modération avant publication</h3><p>Les commentaires, les questions anonymes et les réponses ne deviennent visibles qu'après un verdict favorable de la modération. En cas de doute ou de panne, rien n'est publié.</p></div>
+    <div class="card"><h3>Un anonymat garanti par la technique</h3><p>L'anonymat n'est pas un réglage d'affichage : l'auteur d'un contenu anonyme n'est transmis nulle part, même indirectement.</p></div>
+    <div class="card"><h3>De l'actualité fraîche, toujours</h3><p>Des règles écrites dans le code écartent les pronostics, les résultats sportifs à venir, les débats sans date et les sujets déjà tranchés.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="k">Modèle économique</div>
+  <h2>Gratuit pour voter. Payant pour aller plus loin.</h2>
+  <div class="grid g3">
+    <div class="card"><div class="num">0 €</div><p>Voter, commenter, partager, jouer : tout l'essentiel de Take est gratuit.</p></div>
+    <div class="card"><div class="num">3<em>/sem.</em></div><p>Chacun peut poser trois questions anonymes par semaine sans payer.</p></div>
+    <div class="card"><div class="num">0,99 $</div><p>Au-delà, la question anonyme supplémentaire est payante. Les prix et les compteurs sont tenus par le serveur, jamais par l'app.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="k">Le produit aujourd'hui</div>
+  <h2>Une app complète, sur tous les écrans.</h2>
+  <div class="grid g2">
+    <div class="card">
+      <ul class="clean">
+        <li><b>iPhone et Android</b>, plus une version web, avec la même expérience.</li>
+        <li><b>Six langues</b> dès le départ : français, anglais, espagnol, allemand, italien, portugais.</li>
+        <li><b>En bêta privée</b> sur TestFlight, testée version après version avant chaque envoi.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <ul class="clean">
+        <li><b>Une infrastructure moderne</b> : serveurs Cloudflare au plus près des utilisateurs, base Postgres.</li>
+        <li><b>Des contrôles automatiques</b> à chaque changement : tests, fluidité mesurée, captures avant et après.</li>
+        <li><b>Une IA au service du produit</b> : curation de l'actualité, contexte neutre, modération, traduction.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="k">La suite</div>
+  <h2>Faire de Take le baromètre du monde, en temps réel.</h2>
+  <p class="lead">Les prochaines étapes : finir la bêta, poser la nouvelle identité visuelle autour de la Terre, puis ouvrir Take au public. À terme, chaque grand fait d'actualité aura sa réponse sur Take : ce que le monde en pense, au moment où ça se passe.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">Take · document de présentation, novembre 2026. Les visuels montrent l'application réelle ; les chiffres de vote sont des exemples.</div></footer>
+</body></html>
